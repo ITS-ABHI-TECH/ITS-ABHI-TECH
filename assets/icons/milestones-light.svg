@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1188 158" width="100%" role="img" aria-label="Verified GitHub Milestones for ITS-ABHI-TECH">
+  <rect x="1" y="1" width="1186" height="156" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="20" y="34" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="700">Verified GitHub Milestones</text>
+  <text x="1168" y="34" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">Auto-synced via GitHub GraphQL API</text>
+  
+    <g transform="translate(20, 54)">
+      <rect width="276" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+      <circle cx="22" cy="24" r="6" fill="#0284C7"/>
+      <text x="36" y="28" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">LOGISTICS ML STAR</text>
+      <text x="16" y="56" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">5 Stars</text>
+      <text x="16" y="75" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">INT375ABHISHEK</text>
+    </g>
+    <g transform="translate(310, 54)">
+      <rect width="276" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+      <circle cx="22" cy="24" r="6" fill="#7C3AED"/>
+      <text x="36" y="28" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">ANNUAL ACTIVITY</text>
+      <text x="16" y="56" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">229 Contribs</text>
+      <text x="16" y="75" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">44 active days</text>
+    </g>
+    <g transform="translate(600, 54)">
+      <rect width="276" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+      <circle cx="22" cy="24" r="6" fill="#16A34A"/>
+      <text x="36" y="28" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">BEST STREAK</text>
+      <text x="16" y="56" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">4 Days</text>
+      <text x="16" y="75" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">Consecutive coding</text>
+    </g>
+    <g transform="translate(890, 54)">
+      <rect width="276" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+      <circle cx="22" cy="24" r="6" fill="#0284C7"/>
+      <text x="36" y="28" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">LIVE DEPLOYMENTS</text>
+      <text x="16" y="56" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">2 Web Apps</text>
+      <text x="16" y="75" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">Vercel &amp; GitHub Pages</text>
+    </g>
+</svg>

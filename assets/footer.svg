@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" role="img" aria-label="Thanks for visiting Abhishek Kumar's GitHub profile">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="footWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#39FF14" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="footWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#39FF14"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="150" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="150" fill="url(#footBg)"/>
+    <path fill="url(#footWave1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M0,65 C280,25 480,105 760,55 C980,15 1100,85 1200,45 L1200,150 L0,150 Z;
+        M0,50 C260,95 520,20 780,70 C990,105 1100,35 1200,65 L1200,150 L0,150 Z;
+        M0,65 C280,25 480,105 760,55 C980,15 1100,85 1200,45 L1200,150 L0,150 Z"/>
+    </path>
+    <path fill="url(#footWave2)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite" values="
+        M0,85 C240,120 500,45 780,95 C980,125 1110,60 1200,80 L1200,150 L0,150 Z;
+        M0,75 C260,45 520,115 800,75 C1000,45 1110,105 1200,70 L1200,150 L0,150 Z;
+        M0,85 C240,120 500,45 780,95 C980,125 1110,60 1200,80 L1200,150 L0,150 Z"/>
+    </path>
+    <rect x="300" y="34" width="600" height="2" rx="1" fill="url(#footAccent)" opacity="0.75"/>
+    <text x="600" y="72" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="1.2">
+      Thanks for exploring my repositories!
+    </text>
+    <text x="600" y="104" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13.5" letter-spacing="1">
+      Learn. Build. Innovate. Repeat.  //  ITS-ABHI-TECH  ·  Punjab, India
+    </text>
+    <rect x="1" y="1" width="1198" height="148" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

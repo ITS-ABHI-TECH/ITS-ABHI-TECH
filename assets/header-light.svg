@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Abhishek Kumar — Software Developer | AI &amp; ML Enthusiast | Data Analytics">
+  <defs>
+    <linearGradient id="bgGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+
+    <linearGradient id="neonLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="80%" stop-color="#16A34A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A">
+        <animate attributeName="stop-color" values="#0F172A;#0284C7;#0F172A" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#0284C7">
+        <animate attributeName="stop-color" values="#0284C7;#7C3AED;#0284C7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#0F172A;#7C3AED" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="wave1GradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#16A34A" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <linearGradient id="wave2GradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <pattern id="cyberGridL" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="0.7" stroke-opacity="0.55"/>
+      <circle cx="0" cy="0" r="1.1" fill="#0284C7" fill-opacity="0.22"/>
+    </pattern>
+
+    <clipPath id="cardClipL">
+      <rect x="0" y="0" width="1200" height="340" rx="18"/>
+    </clipPath>
+
+    <clipPath id="clipL0">
+      <rect x="260" y="226" width="0" height="36">
+        <animate id="cl0" attributeName="width" begin="0s;cl5.end" dur="3.4s" values="0;680;680;0" keyTimes="0;0.48;0.86;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipL1">
+      <rect x="260" y="226" width="0" height="36">
+        <animate id="cl1" attributeName="width" begin="cl0.end" dur="3.4s" values="0;680;680;0" keyTimes="0;0.48;0.86;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipL2">
+      <rect x="260" y="226" width="0" height="36">
+        <animate id="cl2" attributeName="width" begin="cl1.end" dur="3.4s" values="0;680;680;0" keyTimes="0;0.48;0.86;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipL3">
+      <rect x="260" y="226" width="0" height="36">
+        <animate id="cl3" attributeName="width" begin="cl2.end" dur="3.4s" values="0;680;680;0" keyTimes="0;0.48;0.86;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipL4">
+      <rect x="260" y="226" width="0" height="36">
+        <animate id="cl4" attributeName="width" begin="cl3.end" dur="3.4s" values="0;680;680;0" keyTimes="0;0.48;0.86;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipL5">
+      <rect x="260" y="226" width="0" height="36">
+        <animate id="cl5" attributeName="width" begin="cl4.end" dur="3.4s" values="0;680;680;0" keyTimes="0;0.48;0.86;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect width="1200" height="340" fill="url(#bgGradL)"/>
+    <rect width="1200" height="340" fill="url(#cyberGridL)"/>
+
+    <path fill="url(#wave1GradL)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
+        M0,275 C240,225 420,320 660,265 C900,210 1050,300 1200,255 L1200,340 L0,340 Z;
+        M0,260 C260,310 460,220 700,275 C920,325 1080,235 1200,270 L1200,340 L0,340 Z;
+        M0,275 C240,225 420,320 660,265 C900,210 1050,300 1200,255 L1200,340 L0,340 Z"/>
+    </path>
+    <path fill="url(#wave2GradL)">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite" values="
+        M0,295 C200,330 480,245 760,295 C980,335 1100,265 1200,290 L1200,340 L0,340 Z;
+        M0,285 C250,245 500,330 780,275 C990,235 1120,315 1200,280 L1200,340 L0,340 Z;
+        M0,295 C200,330 480,245 760,295 C980,335 1100,265 1200,290 L1200,340 L0,340 Z"/>
+    </path>
+
+    <g stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+      <polyline points="32,68 32,32 76,32"/>
+      <polyline points="1168,68 1168,32 1124,32"/>
+      <polyline points="32,272 32,308 76,308"/>
+      <polyline points="1168,272 1168,308 1124,308"/>
+    </g>
+
+    <g transform="translate(468, 42)">
+      <rect width="264" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="20" cy="14" r="4" fill="#16A34A">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="34" y="18" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="1.4">ITS-ABHI-TECH // PUNJAB, IN</text>
+    </g>
+
+    <text x="600" y="138" text-anchor="middle" fill="url(#titleGradL)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="56" font-weight="800" letter-spacing="6">
+      ABHISHEK KUMAR
+    </text>
+
+    <rect x="260" y="158" width="680" height="2.2" rx="1.1" fill="url(#neonLineL)"/>
+
+    <text x="600" y="195" text-anchor="middle" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="19" font-weight="600" letter-spacing="1.6">
+      Software Developer  |  AI &amp; ML Enthusiast  |  Data Analytics
+    </text>
+
+    <rect x="240" y="220" width="720" height="46" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="262" y="249" fill="#16A34A" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17" font-weight="700">&gt;_</text>
+
+    <g clip-path="url(#clipL0)">
+      <text x="600" y="249" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17.5" font-weight="600">Welcome to my digital universe</text>
+    </g>
+    <g clip-path="url(#clipL1)">
+      <text x="600" y="249" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17.5" font-weight="600">Aspiring Software Engineer</text>
+    </g>
+    <g clip-path="url(#clipL2)">
+      <text x="600" y="249" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17.5" font-weight="600">Artificial Intelligence &amp; Machine Learning</text>
+    </g>
+    <g clip-path="url(#clipL3)">
+      <text x="600" y="249" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17.5" font-weight="600">Exploring Data Analytics</text>
+    </g>
+    <g clip-path="url(#clipL4)">
+      <text x="600" y="249" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17.5" font-weight="600">Building solutions through technology</text>
+    </g>
+    <g clip-path="url(#clipL5)">
+      <text x="600" y="249" text-anchor="middle" fill="#7C3AED" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17.5" font-weight="600">Learn. Build. Innovate. Repeat.</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+</svg>

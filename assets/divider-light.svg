@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="75%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="13" width="1120" height="2" rx="1" fill="url(#divGradL)" opacity="0.45"/>
+  <rect x="40" y="12.5" width="180" height="3" rx="1.5" fill="url(#pulseGradL)">
+    <animate attributeName="x" values="40;980;40" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="600,6 607,14 600,22 593,14" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
+  <circle cx="600" cy="14" r="2.2" fill="#16A34A">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
