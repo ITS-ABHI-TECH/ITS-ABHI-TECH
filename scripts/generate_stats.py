@@ -413,16 +413,16 @@ def render_project_card(
   </defs>
   <rect x="1" y="1" width="578" height="182" rx="14" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.5"/>
   <rect x="22" y="14" width="536" height="3" rx="1.5" fill="url(#projBar_{esc(repo_name)}_{theme_name})"/>
-  <text x="22" y="42" fill="{t['text']}" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="700">{esc(title)}</text>
-  <rect x="422" y="25" width="136" height="22" rx="11" fill="{t['surface2']}" stroke="{t['purple']}" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="490" y="40" text-anchor="middle" fill="{t['purple']}" font-family="Consolas, monospace" font-size="10" font-weight="700">{esc(status_badge)}</text>
-  <text x="22" y="62" fill="{t['muted']}" font-family="Consolas, monospace" font-size="11">ITS-ABHI-TECH/{esc(repo_name)}</text>
-  <text x="22" y="90" fill="{t['text']}" opacity="0.9" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">{esc(summary_line1)}</text>
-  <text x="22" y="110" fill="{t['text']}" opacity="0.9" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">{esc(summary_line2)}</text>
+  <text x="22" y="42" fill="{t['text']}" font-family="'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="700">{esc(title)}</text>
+  <rect x="430" y="25" width="128" height="22" rx="11" fill="{t['surface2']}" stroke="{t['purple']}" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="494" y="40" text-anchor="middle" fill="{t['purple']}" font-family="Consolas, monospace" font-size="10" font-weight="700">{esc(status_badge)}</text>
+  <text x="22" y="64" fill="{t['muted']}" font-family="Consolas, monospace" font-size="11">ITS-ABHI-TECH/{esc(repo_name)}</text>
+  <circle cx="410" cy="60" r="4.5" fill="{esc(lang_color)}"/>
+  <text x="420" y="64" fill="{t['muted']}" font-family="Consolas, monospace" font-size="11">{esc(language)}</text>
+  <text x="558" y="64" text-anchor="end" fill="{t['muted']}" font-family="Consolas, monospace" font-size="11">&#9733; {stars}  &#9090; {forks}</text>
+  <text x="22" y="94" fill="{t['text']}" opacity="0.9" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">{esc(summary_line1)}</text>
+  <text x="22" y="114" fill="{t['text']}" opacity="0.9" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">{esc(summary_line2)}</text>
   {''.join(tag_pills)}
-  <circle cx="430" cy="149" r="5" fill="{esc(lang_color)}"/>
-  <text x="440" y="153" fill="{t['muted']}" font-family="Consolas, monospace" font-size="11">{esc(language)}</text>
-  <text x="558" y="153" text-anchor="end" fill="{t['muted']}" font-family="Consolas, monospace" font-size="11">★ {stars}  ⑂ {forks}</text>
 </svg>
 """
 

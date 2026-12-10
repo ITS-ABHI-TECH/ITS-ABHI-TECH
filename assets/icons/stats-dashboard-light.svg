@@ -43,7 +43,7 @@
       <rect width="170" height="80" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
       <rect x="0" y="14" width="3.5" height="52" rx="1.75" fill="#7C3AED"/>
       <text x="14" y="25" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">ACTIVE DAYS</text>
-      <text x="14" y="52" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800">45</text>
+      <text x="14" y="52" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800">44</text>
       <text x="14" y="70" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5">Contribution days (1Y)</text>
     </g>
     <g transform="translate(392, 160)">

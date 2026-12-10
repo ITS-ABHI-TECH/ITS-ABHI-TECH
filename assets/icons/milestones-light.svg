@@ -15,7 +15,7 @@
       <circle cx="22" cy="24" r="6" fill="#7C3AED"/>
       <text x="36" y="28" fill="#475569" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">ANNUAL ACTIVITY</text>
       <text x="16" y="56" fill="#0F172A" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">231 Contribs</text>
-      <text x="16" y="75" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">45 active days</text>
+      <text x="16" y="75" fill="#475569" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5">44 active days</text>
     </g>
     <g transform="translate(600, 54)">
       <rect width="276" height="86" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
