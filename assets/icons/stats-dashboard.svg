@@ -50,7 +50,7 @@
       <rect width="170" height="80" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
       <rect x="0" y="14" width="3.5" height="52" rx="1.75" fill="#39FF14"/>
       <text x="14" y="25" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">FOLLOWERS</text>
-      <text x="14" y="52" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800">1</text>
+      <text x="14" y="52" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800">2</text>
       <text x="14" y="70" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5">GitHub @ITS-ABHI-TECH</text>
     </g>
 </svg>
